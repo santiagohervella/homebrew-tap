@@ -13,7 +13,6 @@ cask "letter-switch" do
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/LetterSwitch.app"]
-    run "/usr/bin/open", args: ["{{appdir}}/LetterSwitch.app"]
   end
 
   uninstall launchctl: "com.santiagohervella.letter-switch"
