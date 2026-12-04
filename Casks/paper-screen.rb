@@ -13,7 +13,6 @@ cask "paper-screen" do
 
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/PaperScreen.app"]
-    run "/usr/bin/open", args: ["{{appdir}}/PaperScreen.app"]
   end
 
   uninstall quit: "com.santiagohervella.paper-screen"
